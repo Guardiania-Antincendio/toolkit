@@ -1,0 +1,96 @@
+GUARDIANÌA ANTINCENDI — i file che il sito cerca nella cartella assets
+aggiornato il 19 ottobre 2026, ore 00:30
+
+COME FUNZIONA
+Ogni immagine va salvata in questa cartella con il nome esatto scritto qui
+sotto. Non serve toccare l'HTML: il sito la trova da solo. Finché il file non
+c'è, al suo posto resta un riquadro con la dicitura tra parentesi quadre.
+Formati: JPEG per fotografie e screenshot, PNG per i loghi, qualità 80.
+
+
+=====================================================================
+NON MANCA PIÙ NIENTE
+=====================================================================
+
+Tutte le immagini che il sito cerca sono nella cartella. Restano vuoti
+soltanto i tre riquadri a tutta colonna delle sezioni "Guida per
+l'accoglienza", "Le regole della chat" e "Il controllo periodico" della
+pagina Gestione generale del gruppo: sono vuoti anche nel prototipo e non
+sappiamo ancora cosa debbano mostrare. Quando si deciderà, i nomi sono
+gestione-accoglienza.jpg, gestione-regole.jpg e gestione-verifica.jpg,
+larghi 1268 px e con altezza libera.
+
+=====================================================================
+TUTTO IL RESTO È COLLEGATO
+=====================================================================
+
+HOME
+  apertura.mp4 · apertura.jpg
+  scheda-deterrenza.jpg · scheda-facile.jpg · scheda-efficace.jpg
+  logo-segnalazioni-incendi-sicilia.png · logo-rewild-sicily.png
+  logo-muschio-ribelle.png · logo-radura-353.png
+  logo-guardiani-dei-boschi.png · logo-osservatorio-incendi-sicilia.png
+
+INIZIA A FARE GUARDIANÌA
+  inizia-vademecum.jpg · inizia-gruppo.jpg · inizia-crea-gruppo.jpg
+
+CREA UN GRUPPO, le sei fasi
+  fase-1.jpg … fase-6.jpg
+
+RISORSE PER GRUPPI ATTIVI
+  risorse-ruoli.jpg · risorse-diffondere.jpg · risorse-evolvere.jpg
+
+SEGNALAZIONI
+  segnalazioni-incolti.jpg · segnalazioni-rifiuti.jpg · segnalazioni-catasto.jpg
+
+TOOLKIT, diciassette schede
+  toolkit-vademecum · toolkit-adesioni · toolkit-alleati · toolkit-ruoli
+  toolkit-checklist · toolkit-gestione · toolkit-presidi · toolkit-windy
+  toolkit-prenotazione · toolkit-turni · toolkit-modulo · toolkit-messaggi
+  toolkit-scheda-gruppo · toolkit-segnalazioni · toolkit-comunicato
+  toolkit-evolvere · toolkit-verifica
+
+COME TROVARE I PRESIDI, ventitré immagini
+  tre schede:   presidi-scheda-aree · presidi-scheda-interviste · presidi-scheda-mappa
+  tre figure:   presidi-effis · presidi-castellammare · presidi-mymaps
+  sei passi:    presidi-aree-1 … presidi-aree-6
+  cinque passi: presidi-interviste-1 … presidi-interviste-5
+  sei passi:    presidi-mappa-1 … presidi-mappa-6
+
+METODI DI PRENOTAZIONE, le tre schede in cima
+  prenotazione-scheda-tabella.jpg · prenotazione-scheda-modulo.jpg
+  prenotazione-scheda-sondaggio.jpg
+
+GESTIONE GENERALE DEL GRUPPO, le tre schede di "come entra una persona nuova"
+  gestione-adesioni.jpg      il modulo stampato diffuso in un evento
+  gestione-social.jpg        la storia sui social con il gruppo chiuso
+  gestione-passaparola.jpg   il passaparola
+
+COME USARE WINDY
+  windy-vento.jpg · windy-rischio.jpg
+  Sono i due gruppi da tre schermate del telefono, esportati interi.
+
+METODI DI PRENOTAZIONE
+  prenotazione-tabella.jpg · prenotazione-modulo.jpg · prenotazione-sondaggio.jpg
+  prenotazione-indicazioni.jpg   il foglio "Come funziona il gruppo operativo"
+
+MAPPARE GLI ALLEATI
+  alleati-foglio-1.jpg · alleati-foglio-2.jpg
+
+EVOLVERE I PRESIDI
+  evolvere-foglio-1.jpg · evolvere-foglio-2.jpg · evolvere-foglio-3.jpg
+
+
+=====================================================================
+NON SERVONO FILE
+=====================================================================
+  La mappa della Sicilia e i cinque punti sono dentro il sito come disegno
+  vettoriale. Le sei icone disegnate a mano di "cosa portare al turno"
+  anche. Le coordinate dei punti stanno in icone.py.
+  Il video della formazione è stato tolto dalla home.
+
+
+ORIGINALI
+  originali-figma/                    le esportazioni con i nomi generici
+  originali-figma/lotto-18-ottobre/   quelle consegnate il 18 ottobre
+  originali-figma/doppioni/           i file risultati identici a un altro
