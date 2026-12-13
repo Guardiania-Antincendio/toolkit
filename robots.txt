@@ -1,0 +1,5 @@
+# Prototipo di tesi in revisione: il sito non va indicizzato.
+# Quando diventa pubblico, cancellare questo file e la riga
+# <meta name="robots" content="noindex, nofollow"> dalle pagine.
+User-agent: *
+Disallow: /
