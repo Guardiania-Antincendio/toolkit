@@ -506,7 +506,7 @@ main{ display:block; }
 .riga-chiara{ height:1px; background:rgba(244,240,226,.25); }
 .colonne{
   display:grid;
-  grid-template-columns:368fr 250fr 260fr 270fr;
+  grid-template-columns:368fr 250fr 530fr;
   gap:clamp(20px,2.78vw,40px);
 }
 .colonna h3{
@@ -519,12 +519,14 @@ main{ display:block; }
   color:rgba(244,240,226,.62);
 }
 .colonna ul{ margin:0; padding:0; list-style:none; display:flex; flex-direction:column; gap:14px; }
-.colonna a{ text-decoration:none; color:rgba(244,240,226,.9); font-size:16px; }
+.colonna a{ text-decoration:none; color:rgba(244,240,226,.9); font-size:16px; overflow-wrap:anywhere; }
 .colonna a:hover{ color:var(--giallo); }
 .colonna li.vuoto{ color:rgba(244,240,226,.62); font-size:16px; }
 .identita .marchio{ margin-bottom:24px; }
 .identita p{ margin:0 0 24px; font-size:16px; color:rgba(244,240,226,.7); }
 .identita .dominio{ font-weight:600; color:rgba(244,240,226,.95); }
+.identita .dominio a{ font-weight:600; color:rgba(244,240,226,.95); overflow-wrap:anywhere; }
+.identita .dominio a:hover{ color:var(--giallo); }
 .chiusura{
   display:flex;
   justify-content:space-between;
@@ -1205,7 +1207,7 @@ Nome ………… Cognome ……………</pre><p class="modello__nota">L'anno d
           <span>Guardianìa Antincendio</span>
         </span>
         <p>Nei giorni di caldo, vento forte e aria secca si presidiano i punti da cui il fuoco parte ogni anno.</p>
-        <p class="dominio">www.guardianiaantincendi-sicilia.it</p>
+        <p class="dominio"><a href="https://guardiania-antincendio.github.io/toolkit/">guardiania-antincendio.github.io/toolkit</a></p>
       </div>
 
       <div class="colonna">
@@ -1222,17 +1224,7 @@ Nome ………… Cognome ……………</pre><p class="modello__nota">L'anno d
       <div class="colonna">
         <h3>Contatti</h3>
         <ul>
-          <li class="vuoto">[ mail: da completare ]</li>
-          <li class="vuoto">[ Telegram: da completare ]</li>
-          <li class="vuoto">[ WhatsApp: da completare ]</li>
-        </ul>
-      </div>
-
-      <div class="colonna">
-        <h3>Seguici</h3>
-        <ul>
-          <li class="vuoto">[ Instagram: da completare ]</li>
-          <li class="vuoto">[ Facebook: da completare ]</li>
+          <li><a href="mailto:guardiania.antincendio@gmail.com">guardiania.antincendio@gmail.com</a></li>
         </ul>
       </div>
     </div>
@@ -1240,8 +1232,7 @@ Nome ………… Cognome ……………</pre><p class="modello__nota">L'anno d
     <div class="riga-chiara"></div>
 
     <div class="chiusura">
-      <p>[ Crediti: nome, ateneo, corso, anno, relatore ]</p>
-      <p>[ Licenza: da definire ]</p>
+      <p>Un lavoro di comunità, supportato da Muschio Ribelle e Guardiani dei Boschi</p>
     </div>
   </div>
 </footer><script>
